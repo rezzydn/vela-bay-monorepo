@@ -1,0 +1,25 @@
+{
+  "name": "vela-bay",
+  "private": true,
+  "version": "0.0.0",
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "workspaces": [
+    "packages/*",
+    "sites/*"
+  ],
+  "scripts": {
+    "build": "npm run build --workspaces --if-present",
+    "dev:one": "npm run dev -w vela-bay-one",
+    "dev:patricia": "npm run dev -w vela-bay-patricia",
+    "dev:george": "npm run dev -w vela-bay-george",
+    "dev:alice": "npm run dev -w vela-bay-alice",
+    "dev:henry": "npm run dev -w vela-bay-henry",
+    "dev:victoria": "npm run dev -w vela-bay-victoria",
+    "dev:edward": "npm run dev -w vela-bay-edward",
+    "dev:charlotte": "npm run dev -w vela-bay-charlotte",
+    "dev:arthur": "npm run dev -w vela-bay-arthur",
+    "dev:isabella": "npm run dev -w vela-bay-isabella"
+  }
+}
